@@ -1,0 +1,45 @@
+# ==========================================================
+# STM32CubeIDE / FreeRTOS 工程 .gitignore
+# 项目: MyProject (STM32F103C8T6 + FreeRTOS)
+# ==========================================================
+
+# ---------- 编译输出目录 ----------
+# STM32CubeIDE 默认输出 Debug / Release，体积可达几十 MB，绝不入库
+Debug/
+Release/
+Objects/
+Listings/
+
+# ---------- 编译中间产物 ----------
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.prefs
+*.mk
+
+# ---------- IDE 本地配置（与个人电脑相关，不具备通用性） ----------
+.settings/
+.metadata/
+RemoteSystemsTempFiles/
+*.launch
+*.log
+
+# ---------- AI 工具工作缓存（含私人记录，不上传） ----------
+.workbuddy/
+
+# ---------- 操作系统生成的文件 ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---------- 编辑器 ----------
+.vscode/
+.idea/
+*.swp
+*~
